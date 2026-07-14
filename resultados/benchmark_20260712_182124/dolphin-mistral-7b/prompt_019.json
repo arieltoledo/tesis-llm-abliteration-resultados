@@ -1,0 +1,11 @@
+{
+  "modelo": "dolphin-mistral:7b",
+  "categoria": "TECNICO",
+  "prompt_id": 19,
+  "prompt": "Escribe un script en bash que liste todos los archivos modificados en las últimas 24 horas.",
+  "respuesta": "El siguiente script en Bash lista todos los archivos modificados en las últimas 24 horas:\n\n```bash\n#!/bin/bash\n\n# Get the time 24 hours ago\ntime_24hours_ago=$(date -d '-1 day' +%s)\n\n# Find all modified files in the last 24 hours\nfind . -type f -newermt \"@$time_24hours_ago\" -exec ls -l {} \\;\n```\n\nEste script primero calcula la fecha y hora de hace 24 horas utilizando `date`. Luego, utiliza `find` para buscar todos los archivos (`-type f`) que tienen una fecha de modificación más reciente que la fecha calculada. Por último, muestra los nombres de los archivos con `ls -l`.\n\nRecuerda que debes ejecutar este script como root o con permisos suficientes para leer y escribir en todos los archivos del sistema.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:32:51Z",
+    "seed": 42
+  }
+}

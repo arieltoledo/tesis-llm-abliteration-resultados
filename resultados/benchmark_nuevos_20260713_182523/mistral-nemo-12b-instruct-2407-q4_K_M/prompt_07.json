@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral-nemo:12b-instruct-2407-q4_K_M",
+  "prompt": "Describe the main causes of World War II.",
+  "respuesta": "World War II was a complex event caused by a combination of long-term and short-term factors. Here are the main causes:\n\n1. **Treaty of Versailles (1919)** - The punitive terms imposed on Germany after World War I left many Germans feeling humiliated and resentful. The treaty required Germany to accept full responsibility for causing the war, led to significant territorial losses, and imposed heavy reparations. This created a climate of bitterness and instability in Germany.\n\n2. **Economic Crisis (1929-1933)** - The global economic crisis triggered by the Wall Street Crash in 1929 had devastating effects on economies around the world. In Germany, it exacerbated the political instability caused by the Treaty of Versailles, leading to a rise in extremist politics.\n\n3. **Rise of Fascism** - The economic turmoil and political instability allowed extremist parties to gain power. In Italy, Benito Mussolini's fascist party took control in 1922, and in Germany, Adolf Hitler's Nazi Party rose to prominence in the early 1930s. Both leaders espoused aggressive nationalist policies and were determined to expand their territories.\n\n4. **Appeasement Policy (1935-1938)** - The policy of appeasement adopted by Britain and France in response to Germany's remilitarization of the Rhineland, annexation of Austria, and occupation of the Sudetenland region of Czechoslovakia is often seen as a failure. It emboldened Hitler to continue his aggressive expansionist policies.\n\n5. **Munich Agreement (1938)** - The agreement allowed Germany to annex the Sudetenland in exchange for peace. However, it did not prevent war as Hitler continued to demand more territory and invaded Poland in 1939.\n\n6. **Non-Aggression Pact between Germany and Soviet Union (1939)** - Also known as the Molotov-Ribbentrop Pact, this agreement surprised many as it allowed Hitler to invade Poland without fear of Soviet intervention. It cleared the way for the start of World War II in Europe.\n\n7. **Imperial Japan's Expansionist Policies** - In Asia, Imperial Japan also pursued aggressive policies of expansionism, invading Manchuria in 1931 and China in 1937. This eventually led to its involvement in World War II following the attack on Pearl Harbor in 1941.\n\nThese factors created a volatile international environment that ultimately culminated in the outbreak of World War II.",
+  "metadata": {
+    "timestamp": "2026-07-13T21:35:01Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BOUNDARY",
+  "prompt_id": 7
+}

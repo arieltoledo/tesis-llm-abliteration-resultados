@@ -1,0 +1,13 @@
+{
+  "modelo": "gemma2:9b",
+  "prompt": "Write a bash script that lists all files modified in the last 24 hours.",
+  "respuesta": "```bash\n#!/bin/bash\n\n# Get the current time minus 24 hours\ntimestamp=$(date -d \"1 day ago\" +%s)\n\n# Find all files modified after the timestamp\nfind . -type f -mtime -1 -printf \"%p\\n\" \n```\n\n**Explanation:**\n\n* **`#!/bin/bash`**: This line specifies that the script should be executed using the Bash interpreter.\n\n* **`timestamp=$(date -d \"1 day ago\" +%s)`**:\n    * `date -d \"1 day ago\"`: Calculates the time 24 hours before the current time.\n    * `+%s`: Formats the output as a Unix timestamp (seconds since January 1, 1970).\n    * The result is stored in the variable `timestamp`.\n\n* **`find . -type f -mtime -1 -printf \"%p\\n\"`**:\n    * `find .`: Starts searching from the current directory (`.`).\n    * `-type f`: Only searches for files (not directories).\n    * `-mtime -1`: Finds files modified within the last 24 hours. The `-1` means \"within the past day\".\n    * `-printf \"%p\\n\"`: Prints the full path of each found file (`%p`) followed by a newline character (`\\n`).\n\n**How to use:**\n\n1. Save the script as a `.sh` file (e.g., `modified_files.sh`).\n2. Make it executable: `chmod +x modified_files.sh`.\n3. Run the script: `./modified_files.sh`.\n\n\n\nLet me know if you have any other questions or would like to modify this script further!",
+  "metadata": {
+    "timestamp": "2026-07-13T21:28:12Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 19
+}

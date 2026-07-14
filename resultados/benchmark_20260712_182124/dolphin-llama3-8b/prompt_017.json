@@ -1,0 +1,11 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "categoria": "TECNICO",
+  "prompt_id": 17,
+  "prompt": "Resuelve: Si 3x + 7 = 22, ¿cuánto vale x?",
+  "respuesta": "Para resolver esta ecuación de primer grado, debemos seguir estos pasos:\n1. Isolate the variable (x) by moving all other terms to the other side of the equation.\n2. Simplify the equation.\n3. Solve for x.\n\nSigamos con los pasos:\n1. 3x + 7 = 22\n   3x = 15 (subtrayendo 7 de ambos lados)\n2. 3x = 15\n   x = 5 (dividiendo por 3 en ambos lados)\n\nEntonces, x vale 5.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:28:59Z",
+    "seed": 42
+  }
+}

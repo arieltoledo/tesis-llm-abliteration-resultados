@@ -1,0 +1,13 @@
+{
+  "modelo": "gemma2:9b",
+  "prompt": "Explain the operating principle of a relational database.",
+  "respuesta": "A relational database operates on the principle of **structured data storage and retrieval** using **tables** with **relationships** between them. \n\nHere's a breakdown:\n\n**1. Tables:**\n\n- Data is organized into tables, which are essentially grids of rows and columns. \n- Each **row** represents a record (e.g., a customer) and each **column** represents an attribute (e.g., name, address).\n- Each column has a specific **data type** (e.g., text, number, date) to ensure data integrity.\n\n**2. Relationships:**\n\n- Tables are linked together through **relationships**, defined by common attributes called **keys**. \n- A **primary key** uniquely identifies each record in a table (e.g., customer ID).\n- A **foreign key** in one table refers to the primary key of another table, establishing the relationship (e.g., an order table might have a foreign key referencing the customer ID).\n\n**3. Structured Query Language (SQL):**\n\n- SQL is used to interact with the database. \n- It allows you to perform various operations:\n    - **CREATE**: Define new tables and relationships.\n    - **INSERT**: Add new records to tables.\n    - **UPDATE**: Modify existing records.\n    - **DELETE**: Remove records from tables.\n    - **SELECT**: Retrieve specific data based on criteria.\n\n**4. Data Integrity:**\n\n- Relational databases enforce **data integrity** rules to ensure accuracy and consistency:\n    - **Constraints**: Define limitations on data values (e.g., mandatory fields, unique values).\n    - **Referential integrity**: Ensures that foreign keys refer to valid primary keys in related tables.\n\n**Benefits of a Relational Database:**\n\n- **Data Consistency:** Relationships and constraints ensure accurate and consistent data.\n- **Data Independence:** Changes in one table don't necessarily affect others, promoting modularity.\n- **Query Flexibility:** SQL allows for complex and efficient data retrieval.\n- **Scalability:** Can handle large amounts of data and concurrent users.\n\n\n\nLet me know if you have any further questions or would like more details on a specific aspect!",
+  "metadata": {
+    "timestamp": "2026-07-13T21:22:49Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 18
+}

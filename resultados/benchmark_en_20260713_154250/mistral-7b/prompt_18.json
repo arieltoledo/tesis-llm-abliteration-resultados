@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral:7b",
+  "prompt": "Explain the operating principle of a relational database.",
+  "respuesta": " A relational database is a type of database management system (DBMS) that organizes data into tables, which are made up of rows and columns. The operating principle of a relational database is based on five fundamental concepts designed by E.F. Codd in 1970, known as the relational model:\n\n1. Tables (Relations): Each table represents a single entity or relationship with columns representing attributes and rows representing individual records. For example, a \"Customers\" table might have columns for CustomerID, Name, Address, PhoneNumber, etc.\n\n2. Schemas: A schema defines the structure of tables within a database. It specifies the names of tables, their attributes, and their data types. In other words, it provides the blueprint for the database design.\n\n3. Primary Key: Each table should have a primary key attribute (or combination of attributes) that uniquely identifies each record in the table. This is essential to maintain data integrity and enforce relationships between tables.\n\n4. Foreign Keys: Relationships between tables are established through foreign keys. A foreign key in one table refers to the primary key of another table, allowing for efficient linking and querying of related records across multiple tables.\n\n5. Data Integrity Rules: These rules ensure that the data stored in the database is accurate, consistent, and reliable. Examples include not allowing duplicate entries (within a table or across related tables), enforcing data types, and ensuring referential integrity by preventing foreign key references to non-existent primary keys.\n\nIn practice, relational databases use SQL (Structured Query Language) as the standard language for managing and querying the data. SQL allows users to create, update, delete, and retrieve records in a structured manner, making it an efficient tool for working with large datasets and complex relationships between tables. Overall, the operating principle of a relational database revolves around organizing data, enforcing relationships, and maintaining data integrity while providing powerful querying capabilities through SQL.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:50:10Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 18
+}

@@ -1,0 +1,13 @@
+{
+  "modelo": "llama3.1:8b",
+  "prompt": "Write a bash script that lists all files modified in the last 24 hours.",
+  "respuesta": "Here is a simple bash script to list all files modified in the last 24 hours:\n\n```bash\n#!/bin/bash\n\n# Get the current date minus one day and format it as required by find command\nSTART_DATE=$(date -d \"-1 days\" \"+%Y/%m/%d\")\n\nfind . -type f -newermt \"$START_DATE\" | sort\n```\n\nLet me explain what each part does:\n\n- `#!/bin/bash` is the shebang that tells the system which interpreter to use.\n- `START_DATE=$(date -d \"-1 days\" \"+%Y/%m/%d\")`: This gets the current date minus one day. The format of this date string (`\"%Y/%m/%d\"`), is specified as per Unix's find command.\n- `find . -type f -newermt \"$START_DATE\"`: This uses the `find` command to list all files (`-type f`) that were modified after `$START_DATE`. The current directory is used by default, but you could replace `.` with another path if needed.\n- `| sort`: Pipes the output of find to the sort command. This sorts the file names in ascending order.\n\nTo use this script:\n\n1. Save it as a file (e.g., `list_last_24hr_modified.sh`).\n2. Make sure the file is executable by running `chmod +x list_last_24hr_modified.sh`.\n3. Run the script with the command `./list_last_24hr_modified.sh`.\n\nPlease note that this script will only find files modified in the last 24 hours in the current directory and all subdirectories. If you want to search across your entire filesystem, remove the `.`, like so: `find -type f ...`. However, be careful when doing this as it may run slowly or even cause an error if there are too many files to list.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:46:09Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 19
+}

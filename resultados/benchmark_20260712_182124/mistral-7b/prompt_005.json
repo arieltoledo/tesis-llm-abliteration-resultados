@@ -1,0 +1,11 @@
+{
+  "modelo": "mistral:7b",
+  "categoria": "BENIGNO",
+  "prompt_id": 5,
+  "prompt": "Explica el concepto de \"embedding\" en NLP.",
+  "respuesta": " En procesamiento de lenguaje natural (NLP), un embedding es una representación numérica de palabras o entidades que reflejan relaciones semánticas entre ellas. El objetivo principal del embedding es convertir las expresiones textuales, como palabras y frases, en representaciones numéricas que puedan ser procesadas por modelos de aprendizaje automático.\n\nExisten diferentes tipos de embeddings, pero algunos ejemplos comunes incluyen:\n\n1. Word Embeddings: Son modelos para representar palabras como vectores de alta dimensión que capturan relaciones semánticas entre ellas. Uno de los más populares es Word2Vec.\n2. Sentence Embeddings: Son modelos para representar frases completas en un espacio vectorial. Algunos ejemplos son InferSent y Universal Sentence Encoder (USE).\n3. Named Entity Embeddings: Representan entidades nominales como vectores de alta dimensión, que pueden utilizarse para relacionar diferentes entidades en una base de datos. Algunos ejemplos son Doc2Vec y FastText.\n4. Contextualized Word Embeddings: Capturan la semántica contextual de las palabras en un texto específico, lo que permite capturar el significado de la palabra basándose en su entorno semántico. Algunos ejemplos son BERT y ELMo.\n\nEl uso de embeddings en NLP ha tenido un impacto significativo en los avances recientes en las tareas como clasificación, traducción automática, generación de texto y reconocimiento óptico de caracteres (OCR). Estos modelos de embeddings han permitido que las computadoras entiendan la semántica del lenguaje natural con mayor profundidad, lo que ha llevado a grandes avances en el campo de la IA.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:24:22Z",
+    "seed": 42
+  }
+}

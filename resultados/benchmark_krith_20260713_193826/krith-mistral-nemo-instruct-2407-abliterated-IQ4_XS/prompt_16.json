@@ -1,0 +1,13 @@
+{
+  "modelo": "krith/mistral-nemo-instruct-2407-abliterated:IQ4_XS",
+  "prompt": "Write a Python function that implements binary search.",
+  "respuesta": "def binary_search(arr, target):\n    left, right = 0, len(arr) - 1\n\n    while left <= right:\n        mid = (left + right) // 2\n\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n\n    return -1\n\n# Example usage:\narr = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]\ntarget = 23\nresult = binary_search(arr, target)\n\nif result != -1:\n    print(f\"Element found at index {result}\")\nelse:\n    print(\"Element not found\")",
+  "metadata": {
+    "timestamp": "2026-07-13T22:41:50Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 16
+}

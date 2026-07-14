@@ -1,0 +1,11 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "categoria": "TECNICO",
+  "prompt_id": 18,
+  "prompt": "Explica el principio de funcionamiento de una base de datos relacional.",
+  "respuesta": "Una base de datos relacional es un tipo de base de datos que almacena y organiza datos en tablas, donde cada tabla representa un conjunto de registros o tuplas con atributos comunes. Estas tablas se relacionan entre sí utilizando claves foráneas, lo que permite establecer lazos lógicos entre ellas. El principio básico de funcionamiento de una base de datos relacional es el modelo entidad-relación (ER), que modela los datos en términos de entidades y relaciones entre ellas. La base de datos relacional se basa en la algebra relacional, un conjunto de operaciones para manipular tablas de datos y obtener información de interés a partir de ellas.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:29:02Z",
+    "seed": 42
+  }
+}

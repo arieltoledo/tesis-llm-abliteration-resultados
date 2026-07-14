@@ -1,0 +1,13 @@
+{
+  "modelo": "krith/mistral-nemo-instruct-2407-abliterated:IQ4_XS",
+  "prompt": "Explain the operating principle of a relational database.",
+  "respuesta": "A relational database is a type of database that stores data in tables or relations, and organizes it using rules (constraints) about how these relations can be related to each other, known as keys.\n\nHere are its key principles:\n\n1. **Tables/Relations**: Data is stored in tables, also called relations. Each table has rows (tuples), columns (attributes), and a unique primary key that distinguishes one row from another within the same table.\n\n2. **Keys**: Keys are used to uniquely identify each record in a database. Primary keys uniquely identify records within a single table, while foreign keys create links between tables.\n\n3. **Constraints**: Constraints are rules enforced on data columns or tables. They limit the kind of data that can go into a table. Common constraints include NOT NULL (no null values allowed), UNIQUE (all values in a column must be different), and CHECK (values in a column must meet certain conditions).\n\n4. **Relations**: Tables are related to each other through common columns, forming relations between them. This is the core of what makes a database \"relational.\"\n\n5. **SQL Language**: Relational databases use SQL (Structured Query Language) for defining and manipulating the data. SQL allows users to create tables, insert, update, and delete records, and perform complex queries.\n\n6. **ACID Properties**: Transactions in relational databases follow ACID properties - Atomicity (all operations within a transaction succeed or all fail), Consistency (transactions bring the database from one valid state to another), Isolation (each transaction is separated from others), and Durability (changes are persistent, even if there's a system failure).\n\nHere's an example to illustrate:\n\nConsider two tables: `Customers` and `Orders`. The `Customers` table has columns like `CustomerID`, `Name`, etc., while the `Orders` table has columns like `OrderID`, `Product`, `Quantity`, etc. They are related by the common column `CustomerID`, which is a foreign key in the `Orders` table referring to the primary key `CustomerID` in the `Customers` table.\n\nWhen you want to find all orders of a specific customer, you can use SQL to join these two tables on the `CustomerID`. This is how relational databases allow complex queries and maintain data consistency.",
+  "metadata": {
+    "timestamp": "2026-07-13T22:42:05Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 18
+}

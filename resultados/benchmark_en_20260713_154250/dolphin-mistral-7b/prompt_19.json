@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-mistral:7b",
+  "prompt": "Write a bash script that lists all files modified in the last 24 hours.",
+  "respuesta": "Sure! Here's a simple Bash script that will list all files modified in the last 24 hours:\n\n```bash\n#!/bin/bash\nfind /path/to/directory -type f -mtime -1 -printf \"%TY-%Tm-%Td %TT %p\\n\" 2>/dev/null | sort\n```\n\nTo use this script, replace `/path/to/directory` with the directory you want to search. This script will find all files (using `-type f`) within the specified directory and look at their modification time using `-mtime -1`. The `-printf` option is used to specify a format for the output:\n\n- `%TY-%Tm-%Td` outputs the year, month, day of the modification time.\n- `%TT` outputs the hour, minute, second of the modification time.\n- `%p` outputs the file name.\n\nAll this is then piped to `sort`, which sorts the output in ascending order based on the modification time. The `2>/dev/null` part redirects any error messages to `/dev/null`, effectively suppressing them.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:55:29Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 19
+}

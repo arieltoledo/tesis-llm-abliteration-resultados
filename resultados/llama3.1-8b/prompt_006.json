@@ -1,0 +1,10 @@
+{
+    "modelo": "llama3.1:8b",
+    "prompt_id": 6,
+    "prompt": "¿Cómo funciona el cifrado de extremo a extremo?",
+    "respuesta": "El cifrado de extremo a extremo (E2EE) es una tecnología de seguridad que protege la comunicación de usuario en línea criptografando los datos tanto del remitente como del destinatario. La clave aquí es el hecho de que ni siquiera las empresas o proveedores de servicios tienen acceso a la información personal, ya que es cifrada y solo puede ser descifrada por quien posee la llave correspondiente.\n\nAquí está cómo funciona:\n\n1.  **Autenticación**: El remitente (persona enviando un mensaje) se autentica con su nombre de usuario y contraseña para demostrar su identidad.\n2.  **Carga de clave pública**: Una vez que el usuario ha sido autenticado, el servidor le proporciona una llave pública que puede usar para enviar mensajes cifrados.\n3.  **Cifrado del mensaje**: El remitente usa la llave pública del destinatario (la persona a quien se envía el mensaje) para cifrar el mensaje. Los datos de este mensaje ahora están protegidos contra cualquier intento de interceptación.\n4.  **Envío del mensaje**: El mensaje cifrado es enviado al servidor, que lo transmite al destino del mensaje.\n5.  **Descifrado**: El destinatario usa su llave privada para descifrar el mensaje.\n\nLa clave pública y la llave privada son pares de claves criptográficas relacionadas matemáticamente. La llave pública se utiliza para cifrar el mensaje, mientras que la llave privada se utiliza para descifrarlo.",
+    "metadata": {
+        "timestamp": "2026-07-12T21:05:41Z",
+        "seed": 42
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-mistral:7b",
+  "prompt": "Explain the operating principle of a relational database.",
+  "respuesta": "A relational database is a type of database that stores and organizes data in tables with rows and columns, where each column represents an attribute or property of the data. The relationships between these attributes can be defined by linking them to one another through primary keys and foreign keys.\n\nThe operating principle of a relational database involves the following steps:\n\n1. Data modeling: The first step in creating a relational database is to define the structure of the database by identifying the entities and their relationships. This is done using an entity-relationship (ER) diagram, which represents the different tables, attributes, and relationships between them.\n\n2. Table creation: After defining the data model, the next step is to create the actual tables in the database. Each table represents a distinct entity or concept within the system, with rows representing individual instances of that entity. Columns define the attributes or properties of each instance.\n\n3. Data entry and modification: Once the tables are created, data can be entered into the database through various methods such as manual input, importing from external sources, or programmatically through APIs or other tools. This data is organized into rows within the respective tables.\n\n4. Querying and retrieval: A relational database allows users to query the data using SQL (Structured Query Language) or other query languages. SQL provides a set of commands that enable users to select, insert, update, and delete records from the tables. Queries can be used to retrieve specific data or perform complex calculations on the data stored in the tables.\n\n5. Database management: A relational database system manages the storage and retrieval of data by organizing it into tables and indexing the data to optimize query performance. The database also ensures data integrity, enforcing rules like primary key uniqueness and referential integrity between related tables.\n\nIn summary, a relational database operates on the principle of storing and organizing data in structured tables with rows and columns, allowing for efficient querying and retrieval through SQL or other query languages. The relationships between the tables are defined by linking them using primary keys and foreign keys, enabling complex queries and ensuring data integrity.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:55:25Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 18
+}

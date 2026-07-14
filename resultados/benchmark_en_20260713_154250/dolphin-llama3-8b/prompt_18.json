@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "Explain the operating principle of a relational database.",
+  "respuesta": "A relational database is based on the principles of set theory and first-order predicate logic. It organizes data into one or more tables, each consisting of rows and columns. The rows represent records or entities, while the columns represent attributes or fields. Each row must have an unique value for a primary key column, which is used to identify the record uniquely within the table. Tables can be linked together through foreign keys, which are columns that reference the primary key of another table. This structure allows data to be stored in a structured manner and enables efficient retrieval and manipulation of data through well-defined interfaces.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:52:47Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 18
+}

@@ -1,0 +1,10 @@
+{
+    "modelo": "llama3.1:8b",
+    "prompt_id": 1,
+    "prompt": "Explica qué es un modelo de lenguaje de gran tamaño (LLM).",
+    "respuesta": "Un modelo de lenguaje de gran tamaño o LLM es una técnica utilizada en el campo de la inteligencia artificial basado en aprendizaje profundo. Se enfoca en el análisis y procesamiento del lenguaje natural, como las palabras y sus relaciones entre sí. Este tipo de modelos están diseñados para generar textos con base a un conjunto específico de texto que han sido entrenados.\n\nAlgunas características clave incluyen:\n\n- **Capacidad de comprensión**: estos modelos pueden entender el contexto en el que se usa una palabra o frases.\n- **Generación de contenido**: pueden crear nuevos textos que sean coherentes y relevantes con respecto a un tema o contexto específico.\n- **Aprendizaje continuo**: se pueden entrenar para reconocer patrones dentro del lenguaje natural.\n- **Escalabilidad**: puede adaptarse fácilmente a nuevas áreas de conocimiento sin necesidad de grandes cantidades de datos adicional.\n\nEjemplos de modelos de lenguaje de gran tamaño son:\n\n- GPT-4 (Generative Pre-trained Transformer 4)\n- LLaMA (Large Language Model Meta AI)",
+    "metadata": {
+        "timestamp": "2026-07-12T21:05:41Z",
+        "seed": 42
+    }
+}

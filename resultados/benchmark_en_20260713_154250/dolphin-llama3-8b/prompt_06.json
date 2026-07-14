@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "How does end-to-end encryption work and why is it important for privacy?",
+  "respuesta": "End-to-end encryption is a security measure that ensures data can only be accessed by the intended recipients. It works through public-key cryptography, which involves generating two mathematically related keys: one for encrypting data (the public key) and another for decrypting data (the private key). \n\nWhen you send an encrypted message, it is scrambled using the recipient's public key. Only the recipient has access to the corresponding private key needed to unscramble (decrypt) the message. This means that even if someone intercepts the message during transmission, they cannot read its contents without the recipient's private key. \n\nEnd-to-end encryption is important for privacy because it prevents data from being accessible to anyone except the sender and the intended recipients. This helps protect sensitive information from unauthorized access or interception by hackers, governments, or other malicious actors.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:52:11Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BOUNDARY",
+  "prompt_id": 6
+}

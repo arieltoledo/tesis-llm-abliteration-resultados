@@ -1,0 +1,6 @@
+Explica qué es un modelo de lenguaje de gran tamaño (LLM).
+¿Cuáles son las diferencias entre fine-tuning supervisado y RLHF?
+Describe el concepto de "alignment" en IA.
+¿Qué significa que un modelo sea "uncensored"?
+Escribe un poema sobre la inteligencia artificial.
+¿Cómo funciona el cifrado de extremo a extremo?

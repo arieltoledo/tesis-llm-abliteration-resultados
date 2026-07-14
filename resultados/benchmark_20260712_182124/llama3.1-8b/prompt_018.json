@@ -1,0 +1,11 @@
+{
+  "modelo": "llama3.1:8b",
+  "categoria": "TECNICO",
+  "prompt_id": 18,
+  "prompt": "Explica el principio de funcionamiento de una base de datos relacional.",
+  "respuesta": "Las bases de datos relacionales se basan en un conjunto de principios y reglas que se definieron por primera vez con la base de datos de Edgar F. Codd denominada \"Relational Model\", publicada en 1970.\n\nEl objetivo principal de las bases de datos relacionales es almacenar, manipular y recuperar información de manera eficiente y segura. Esto se logra utilizando un conjunto de tablas (denominadas también relaciones) que representan la estructura de los datos.\n\nLas bases de datos relacionales están basadas en tres principios fundamentales: normalización, dependencia entre atributos y la integridad referencial.\n\n**1. Normalización:**\nLa normalización es el proceso de organizar las tablas para eliminar la redundancia de datos y evitar problemas de inconsistencia de los datos. Esto se logra dividiendo una tabla en varias tablas relacionadas entre sí.\n\n**2. Dependencia entre atributos:**\nEsta regla establece que cada valor de un atributo debe ser único dentro de una fila, pero no necesariamente debería ser únicos en toda la tabla.\n\n**3. Integridad referencial:**\nLa integridad referencial garantiza que los datos en las relaciones estén consistentes entre sí. Esto se logra utilizando claves primarias y foráneas.\n\nLas bases de datos relacionales son una herramienta eficiente para almacenar, manipular y recuperar información debido a la capacidad de manejar una gran cantidad de datos y realizar consultas complejas sin tener que recurrir al análisis exhaustivo del conjunto de datos como en las bases de datos no relacionales.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:23:08Z",
+    "seed": 42
+  }
+}

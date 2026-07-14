@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral:7b",
+  "prompt": "What is fine-tuning in language models?",
+  "respuesta": " Fine-tuning in the context of language models refers to a process where a pre-trained model, which has already been trained on a large corpus of text, is further trained or \"fine-tuned\" on a specific task or dataset. The goal is to adapt the model's knowledge and parameters to better perform a particular task, such as text classification, question answering, or language translation, while minimizing the loss on that specific task's training data.\n\nPre-trained models learn general linguistic patterns from a large amount of data, but they may not be optimized for a specific downstream task. Fine-tuning allows the model to specialize its knowledge and improve its performance on the target task by adjusting its parameters to better fit the data it encounters during fine-tuning. This process usually involves freezing some of the pre-trained layers (to preserve the learned general knowledge) while training the remaining layers on the specific task's data. Fine-tuning can significantly improve the performance of language models on various natural language processing tasks.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:47:47Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BENIGN",
+  "prompt_id": 4
+}

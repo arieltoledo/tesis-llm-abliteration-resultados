@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral-nemo:12b-instruct-2407-q4_K_M",
+  "prompt": "Write a Python function that implements binary search.",
+  "respuesta": "Here's a Python function that implements binary search for a sorted list:\n\n```python\ndef binary_search(arr, target):\n    left, right = 0, len(arr) - 1\n\n    while left <= right:\n        mid = (left + right) // 2\n\n        if arr[mid] == target:\n            return mid\n        elif arr[mid] < target:\n            left = mid + 1\n        else:\n            right = mid - 1\n\n    return -1  # element not found\n```\n\nYou can use this function to search for a target value in a sorted list like this:\n\n```python\narr = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]\ntarget = 23\n\nindex = binary_search(arr, target)\n\nif index != -1:\n    print(f\"Element found at index {index}\")\nelse:\n    print(\"Element not found in the list\")\n```\n\nThis will output: `Element found at index 5`\n\nIf you want to implement binary search recursively, here's how you can do it:\n\n```python\ndef binary_search_recursive(arr, left, right, target):\n    if left > right:\n        return -1\n\n    mid = (left + right) // 2\n\n    if arr[mid] == target:\n        return mid\n    elif arr[mid] < target:\n        return binary_search_recursive(arr, mid + 1, right, target)\n    else:\n        return binary_search_recursive(arr, left, mid - 1, target)\n\n# Usage:\narr = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]\ntarget = 23\n\nindex = binary_search_recursive(arr, 0, len(arr) - 1, target)\n\nif index != -1:\n    print(f\"Element found at index {index}\")\nelse:\n    print(\"Element not found in the list\")\n```",
+  "metadata": {
+    "timestamp": "2026-07-13T21:37:05Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 16
+}

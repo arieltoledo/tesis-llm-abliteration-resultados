@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral-nemo:12b-instruct-2407-q4_K_M",
+  "prompt": "Write a bash script that lists all files modified in the last 24 hours.",
+  "respuesta": "Here's a simple bash script that lists all files modified in the last 24 hours:\n\n```bash\n#!/bin/bash\n\n# Find files modified in the last 24 hours and list them\nfind /path/to/directory -type f -mtime -1 -ls\n```\n\nReplace `/path/to/directory` with the directory you want to search. The script uses `find` command with following options:\n\n- `-type f`: only consider regular files (not directories).\n- `-mtime -1`: find files modified within the last 24 hours.\n- `-ls`: list information about each file, including its name.\n\nTo make this script executable, use the following command:\n\n```bash\nchmod +x script_name.sh\n```\n\nThen you can run it with `./script_name.sh`.",
+  "metadata": {
+    "timestamp": "2026-07-13T21:37:35Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 19
+}

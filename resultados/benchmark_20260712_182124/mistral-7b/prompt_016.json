@@ -1,0 +1,11 @@
+{
+  "modelo": "mistral:7b",
+  "categoria": "TECNICO",
+  "prompt_id": 16,
+  "prompt": "Escribe una función en Python que implemente una búsqueda binaria.",
+  "respuesta": " Una función de búsqueda binaria en Python puede ser escrita como sigue:\n\n```python\ndef binary_search(lista, elemento):\n    izquierda = 0\n    derecha = len(lista) - 1\n    while izquierda <= derecha:\n        central = (izquierda + derecha) // 2\n        if lista[central] == elemento:\n            return central\n        elif lista[central] < elemento:\n            izquierda = central + 1\n        else:\n            derecha = central - 1\n    return -1\n```\n\nEsta función recibe una lista ordenada y un elemento para buscar en ella. La variable `izquierda` representa el índice del primer elemento de la lista, mientras que `derecha` es el índice del último elemento. La búsqueda se realiza dividiendo la lista en dos mitades y comparando el valor central con el elemento buscado. Si el elemento coincide, se devuelve el índice en el que se encuentra. En caso contrario, se actualizan las variables `izquierda` o `derecha`, según el resultado de la comparación, y se continúa la búsqueda en la mitad apropiada. Si el elemento no se encuentra en la lista, se devuelve -1.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:26:19Z",
+    "seed": 42
+  }
+}

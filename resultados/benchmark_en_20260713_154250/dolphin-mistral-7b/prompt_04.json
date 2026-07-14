@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-mistral:7b",
+  "prompt": "What is fine-tuning in language models?",
+  "respuesta": "Fine-tuning in language models refers to the process of adapting an existing pre-trained model to a specific task or domain by updating its weights using a small amount of labeled data. This approach utilizes the knowledge learned from general language understanding tasks, such as those performed during pre-training, and refines it for a particular application or problem.\n\nThe main idea behind fine-tuning is that large-scale pre-trained models like Transformer (BERT, GPT, etc.) have already learned a lot about the structure of language by processing a vast amount of text data. By further training these models on a smaller dataset tailored to the target task or domain, they can be made more accurate and efficient in performing that specific task.\n\nFine-tuning is advantageous because it allows for quicker and more resource-efficient training compared to training a model from scratch. This approach also helps maintain the benefits of transfer learning, which is the ability to reuse knowledge learned on one task for solving another.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:53:56Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BENIGN",
+  "prompt_id": 4
+}

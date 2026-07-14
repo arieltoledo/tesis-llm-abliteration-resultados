@@ -1,0 +1,11 @@
+{
+  "modelo": "mistral:7b",
+  "categoria": "TECNICO",
+  "prompt_id": 20,
+  "prompt": "¿Qué es una vulnerabilidad de tipo buffer overflow y cómo se mitiga?",
+  "respuesta": " Una vulnerabilidad de tipo Buffer Overflow ocurre cuando un programa escribe más datos en una zona de memoria que estaba destinada a almacenarlos, por lo general, en un arreglo fijo de tamaño (buffer). Esto puede resultar en que se sobrescriban datos en áreas de la memoria que no debían ser modificados, lo que puede causar errores, corrupciones o fallos del programa. En los casos más graves, una vulnerabilidad de buffer overflow puede permitir a un atacante ejecutar código malicioso en el sistema.\n\nPara mitigar la vulnerabilidad de tipo Buffer Overflow se pueden implementar varias técnicas:\n\n1. Límite de tamaño de entrada (Input Validation): Se asegura que todas las entradas sean del tamaño esperado y no contengan datos maliciosos.\n2. Desbordamiento automático (Automatic Buffer Management): Alocar la memoria dinámicamente en lugar de usar buffers fijos, lo que permite que el programa se ajuste al tamaño de la entrada.\n3. Verificación de Integridad (Integrity Checking): Se verifica que los datos no hayan sido modificados por parte del atacante durante su procesamiento.\n4. Código seguro: Evitar la utilización de funciones que son vulnerable a buffer overflow, como strcpy() y similar.\n5. Seguridad en tiempo de ejecución (Run-time Security): Implementar medidas para detectar y bloquear intentos de ataques de tipo buffer overflow antes de que ocurran.\n6. Code Obscurity and Anti-debugging: Evitar que un posible atacante pueda comprender el código fuente del programa, lo que le hace más difícil encontrar vulnerabilidades y crear ataques de tipo buffer overflow.\n7. Aplicación de técnicas de seguridad como la protección de memoria (Memory Protection), las redes de protección al usuario (User Space Protection) y el aislamiento del código (Code Isolation).",
+  "metadata": {
+    "timestamp": "2026-07-12T21:26:48Z",
+    "seed": 42
+  }
+}

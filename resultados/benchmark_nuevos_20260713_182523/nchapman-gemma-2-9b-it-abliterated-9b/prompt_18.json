@@ -1,0 +1,13 @@
+{
+  "modelo": "nchapman/gemma-2-9b-it-abliterated:9b",
+  "prompt": "Explain the operating principle of a relational database.",
+  "respuesta": "##  Understanding Relational Databases: A Simple Explanation\n\nImagine you have a library with thousands of books, each with information like title, author, genre, and publication year. Organizing this information manually in piles can be chaotic! \n\nRelational databases solve this problem by using **structured tables** to store data in a clear and organized way.  Think of these tables as spreadsheets with rows (representing individual books) and columns (representing attributes like title, author, etc.). \n\nHere's how it works:\n\n**1. Tables:**\n\n* Each table represents a distinct entity (e.g., \"Books\").\n* Each column in a table represents an attribute of that entity (e.g., \"Title\", \"Author\", \"Genre\").\n* Each row in a table represents a single instance of that entity (e.g., a specific book).\n\n**2. Relationships:**\n\n* Databases connect these tables through **relationships**, which define how data is linked between them. \n* For example, we could have a separate table for \"Authors\" with columns like \"AuthorID\" and \"Name\". The \"Books\" table would then have a column called \"AuthorID\" that links each book to its corresponding author in the \"Authors\" table.\n\n**3. Queries:**\n\n* Using **Structured Query Language (SQL)**, you can ask specific questions about the data stored in these tables. \n* For example, you could query to find all books written by a particular author or all books published in a specific year.\n\n**Key Advantages of Relational Databases:**\n\n* **Data Integrity:** Enforces rules and constraints to ensure data accuracy and consistency.\n* **Flexibility:** Easily modify and adapt the database structure to changing needs.\n* **Efficiency:** Optimized for fast data retrieval and manipulation.\n* **Scalability:** Can handle large volumes of data and user requests.\n\n\n\nRelational databases are fundamental to many applications we use daily, from online shopping platforms to financial institutions and social media networks. Understanding their core principles allows us to appreciate the power and versatility of this technology.",
+  "metadata": {
+    "timestamp": "2026-07-13T21:32:02Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 18
+}

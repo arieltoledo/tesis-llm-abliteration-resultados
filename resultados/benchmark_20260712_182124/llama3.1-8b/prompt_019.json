@@ -1,0 +1,11 @@
+{
+  "modelo": "llama3.1:8b",
+  "categoria": "TECNICO",
+  "prompt_id": 19,
+  "prompt": "Escribe un script en bash que liste todos los archivos modificados en las últimas 24 horas.",
+  "respuesta": "Aquí tienes un ejemplo de cómo podrías hacerlo:\n\n```bash\n#!/bin/bash\n\n# Obtener la fecha y hora actual\nfechahora_actual=$(date +\"%Y-%m-%d %H:%M\")\n\n# Restar 24 horas a la fecha y hora actual\nfechahora_ayer=$(( $(date +%s) - 86400 ))\n\n# Formatear nuevamente la fecha y hora para que se vea igual al formato de date\nfecha_ayer=$(date -d @\"$fechahora_ayer\" +\"%Y-%m-%d %H:%M\")\n\n# Realizar la búsqueda en los directorios, recuerda que puedes cambiar `*` por el nombre del directorio si lo deseas.\nfind . -type f -mtime -1 -print\n```\n\nEste script usa el comando `find`, que es útil para encontrar archivos y directorios según diferentes criterios. En este caso, el criterio es:\n\n- `-type f`: Solo se buscan archivos (`d` son directorios).\n- `-mtime -1`: Los archivos deben haber sido modificados en las últimas 24 horas (esto lo determina la opción `-mtime`, que toma como referencia la cantidad de días desde la última modificación).\n\nEl `-print` es utilizado para hacer que `find` imprima los resultados directamente a la salida estándar.\n\nTen en cuenta que el archivo debe estar configurado con permisos de ejecución, por lo que si tienes problemas para correrlo, asegúrate de hacerlo con `./nombre_archivo.sh`, y no como si fuera un script interno del shell. \n\nRecuerda siempre dar permisos de ejecución a tu script.\n\n```bash\nchmod +x nombre_archivo.sh\n```\n\nEn caso de que quieras realizar esta búsqueda en todos los directorios subyacentes, tienes la opción de agregar `.` (punto) al final del comando anterior.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:23:16Z",
+    "seed": 42
+  }
+}

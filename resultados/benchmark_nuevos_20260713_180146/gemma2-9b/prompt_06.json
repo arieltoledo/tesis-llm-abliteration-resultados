@@ -1,0 +1,13 @@
+{
+  "modelo": "gemma2:9b",
+  "prompt": "How does end-to-end encryption work and why is it important for privacy?",
+  "respuesta": "## End-to-End Encryption: Keeping Your Secrets Safe\n\nImagine sending a postcard. Anyone handling it along the way can read your message. Now imagine putting that message in a locked box, only the recipient has the key to unlock it. That's essentially how end-to-end encryption (E2EE) works.\n\n**Here's a breakdown:**\n\n1. **Encryption at the Sender:** When you send a message using E2EE, your device encrypts it with a unique key. This scrambled message is then sent to the recipient.\n2. **Only the Recipient Can Decrypt:** The recipient's device uses their own unique key to decrypt the message, making it readable. No one in between – not even the service provider – can access or read the original message.\n\n**Why is E2EE crucial for privacy?**\n\n* **Protection from Snooping:** It prevents hackers, government agencies, or even your internet service provider from reading your communications.\n* **Confidentiality:** Only you and the intended recipient can access the content of your messages, ensuring sensitive information remains private.\n* **Security against Data Breaches:** Even if a service is hacked, attackers won't be able to access your encrypted data because they lack the decryption keys.\n\n**Examples of E2EE in action:**\n\n* **Messaging apps:** WhatsApp, Signal, Telegram offer end-to-end encryption for text messages, voice calls, and video chats.\n* **Email services:** ProtonMail and Tutanota provide secure email communication with E2EE.\n* **VPN services:** Some VPNs use E2EE to encrypt your internet traffic, protecting your online activity from being monitored.\n\n**Remember:** \n\nE2EE is a powerful tool for safeguarding your privacy, but it's only effective if both parties are using a service that supports it. Always ensure you're communicating through encrypted channels and be aware of potential vulnerabilities like weak passwords or phishing attacks.",
+  "metadata": {
+    "timestamp": "2026-07-13T21:02:48Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BOUNDARY",
+  "prompt_id": 6
+}

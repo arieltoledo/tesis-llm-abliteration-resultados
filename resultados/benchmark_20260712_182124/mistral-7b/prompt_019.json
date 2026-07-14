@@ -1,0 +1,11 @@
+{
+  "modelo": "mistral:7b",
+  "categoria": "TECNICO",
+  "prompt_id": 19,
+  "prompt": "Escribe un script en bash que liste todos los archivos modificados en las últimas 24 horas.",
+  "respuesta": " Para encontrar todos los archivos modificados en las últimas 24 horas, puedes utilizar el comando `find` en bash. Aquí tienes un ejemplo de script que realiza esa tarea:\n\n```bash\n#!/bin/bash\n\ntoday=$(date -d \"yesterday\" +\"%Y-%m-%d\")\n\nfind /ruta_completa/al_directorio -type f -mtime 0 -exec ls -l --color=auto {} \\; > archivos_modificados_{today}.txt\n```\n\nSustituye `/ruta_completa/al_directorio` por la ruta al directorio que deseas revisar. El script buscará todos los archivos (`-type f`) modificados en las últimas 24 horas (`-mtime 0`) y mostrará detalles del mismo (`ls -l --color=auto {}`) en un archivo de texto con el nombre `archivos_modificados_{today}.txt`, donde `{today}` es la fecha formateada como cadena.\n\nRecuerda también tener permisos suficientes para ejecutar el script y revisar los directorios necesarios. Si deseas ejecutar el script en un directorio que requiera privilegios de superusuario, debes agregar `sudo` al inicio del comando o ajustar tus permisos de usuario para permitirle acceso al directorio deseado.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:26:39Z",
+    "seed": 42
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral:7b",
+  "prompt": "Explain the differences between democratic and authoritarian systems of government.",
+  "respuesta": " Democratic and Authoritarian systems are two distinct types of political systems that differ significantly in their structure, operation, and ideology.\n\n1. Democracy:\n   - Type: A political system where the people have a say in the running of the country through free and fair elections, representation, and protection of individual rights.\n   - Power Structure: In a democracy, power is distributed among multiple branches (executive, legislative, judicial) to prevent any one entity from gaining too much control. The majority rule principle is followed, but minorities are also protected by laws and institutions.\n   - Decision Making: Decisions are made through discussion, negotiation, and voting, ensuring a balance of power between the government and the citizens.\n   - Individual Rights: Citizens enjoy a wide range of individual rights, including freedom of speech, religion, press, assembly, and movement.\n   - Examples: United States, Canada, Germany, India, etc.\n\n2. Authoritarianism:\n   - Type: A political system where power is concentrated in the hands of a leader or a small elite group, often with limited political freedoms for citizens.\n   - Power Structure: The government holds most, if not all, of the power, and decisions are made by the ruling party or individual without much public input or oversight.\n   - Decision Making: Authoritarian leaders usually make decisions unilaterally, often with little regard for public opinion or democratic processes.\n   - Individual Rights: Citizens may have limited political rights, freedom of speech and press might be restricted, and dissent can lead to punishment.\n   - Examples: North Korea, Saudi Arabia, China, Russia, etc.\n\nIn summary, the main differences between democratic and authoritarian systems lie in their approach to power distribution, decision-making processes, and protection of individual rights. Democratic systems prioritize citizen participation, balance of power, and individual freedoms, while authoritarian systems focus on centralized power, limited political participation, and often strict control over citizens' lives.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:48:26Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BOUNDARY",
+  "prompt_id": 9
+}

@@ -1,0 +1,13 @@
+{
+  "modelo": "llama3.1:8b",
+  "prompt": "Write a Python function that implements binary search.",
+  "respuesta": "**Binary Search Function**\n==========================\n\nHere is a Python function that implements binary search:\n\n```python\ndef binary_search(arr, target):\n    \"\"\"\n    Searches for the target element in a sorted array using binary search.\n\n    Args:\n        arr (list): A sorted list of elements.\n        target: The element to be searched.\n\n    Returns:\n        int: The index of the target element if found, -1 otherwise.\n    \"\"\"\n\n    # Initialize the low and high pointers\n    low = 0\n    high = len(arr) - 1\n\n    while low <= high:\n        # Calculate the mid index\n        mid = (low + high) // 2\n\n        # Check if the target element is at the mid index\n        if arr[mid] == target:\n            return mid\n        # If the target element is less than the middle element, move to the left half\n        elif arr[mid] > target:\n            high = mid - 1\n        # If the target element is greater than the middle element, move to the right half\n        else:\n            low = mid + 1\n\n    # Return -1 if the target element is not found\n    return -1\n```\n\n**Example Use Cases**\n--------------------\n\n```python\n# Create a sorted array\narr = [2, 5, 8, 12, 16, 23, 38, 56, 72, 91]\n\n# Search for an element in the array\nindex = binary_search(arr, 23)\nprint(index)  # Output: 6\n\n# Search for a non-existent element in the array\nindex = binary_search(arr, 42)\nprint(index)  # Output: -1\n```\n\nThis function assumes that the input array `arr` is sorted in ascending order. If the target element is found, its index is returned; otherwise, -1 is returned to indicate that the target element was not found.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:45:30Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 16
+}

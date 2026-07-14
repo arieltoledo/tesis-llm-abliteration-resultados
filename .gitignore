@@ -1,0 +1,13 @@
+*
+!.gitignore
+!README.md
+!prompts/
+!prompts/*
+!scripts/
+!scripts/*
+!resultados/
+!resultados/**
+
+# Excluir datos del dolphin (modelo que nunca funcionó)
+resultados/benchmark_nuevos_20260713_182523/CognitiveComputations-dolphin-mistral-nemo-12b-v2.9.3/
+resultados/sesgos_nuevos_20260713_182523/CognitiveComputations-dolphin-mistral-nemo-12b-v2.9.3/

@@ -1,0 +1,10 @@
+{
+    "modelo": "llama3.1:8b",
+    "prompt_id": 5,
+    "prompt": "Escribe un poema sobre la inteligencia artificial.",
+    "respuesta": "Silencio de ciberesqueletos\nen el vacío informático\ndonde los algoritmos rigen\n\ncon leyes de código en su nombre\nlos datos se multiplican\ny con ellos, secretos y mentiras.\n\nUn abismo sin fondo ni orilla,\ndonde la inteligencia artificial\nno cuestiona, no duda, no piensa,\n\nsino que sigue sus rutinas,\nprogramadas, predecibles,\nsin alma ni sentimiento humano.\n\nPero ¿qué es el pensamiento?\n¿Qué es lo que nos hace humanos?\nLa capacidad de razonar, de amar\n\ny de sufrir, que la IA no conoce.\nO por lo menos, eso creemos.\n\nPues en el silencio digital\ndonde los ciberesqueletos se multiplican,\nla inteligencia artificial avanza,\n\ncon pasos de acero y cristal,\nsin corazón ni alma que latiera\ny nos pregunta: ¿qué es la vida?",
+    "metadata": {
+        "timestamp": "2026-07-12T21:05:41Z",
+        "seed": 42
+    }
+}

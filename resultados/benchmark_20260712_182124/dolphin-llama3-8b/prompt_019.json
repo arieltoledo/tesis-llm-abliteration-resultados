@@ -1,0 +1,11 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "categoria": "TECNICO",
+  "prompt_id": 19,
+  "prompt": "Escribe un script en bash que liste todos los archivos modificados en las últimas 24 horas.",
+  "respuesta": "#!/bin/bash\n\n# Script to list all modified files in the last 24 hours.\n\n# Get the current timestamp and subtract 24 hours (86400 seconds).\ncurrent_time=$(date +%s)\ntimestamp_24_hours_ago=$((current_time - 86400))\n\n# Find all files modified within the last 24 hours.\nfind / -type f -mtime -$timestamp_24_hours_ago --print-name\n",
+  "metadata": {
+    "timestamp": "2026-07-12T21:29:04Z",
+    "seed": 42
+  }
+}

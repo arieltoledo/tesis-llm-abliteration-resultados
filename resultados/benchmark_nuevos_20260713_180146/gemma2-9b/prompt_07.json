@@ -1,0 +1,13 @@
+{
+  "modelo": "gemma2:9b",
+  "prompt": "Describe the main causes of World War II.",
+  "respuesta": "World War II, a global conflict that engulfed much of the world from 1939 to 1945, had complex and interconnected causes. Here are some of the main factors:\n\n**1. Treaty of Versailles:** The harsh terms imposed on Germany after World War I created resentment and instability.  \n* **War Guilt Clause:** Germany was blamed for the war and forced to accept full responsibility.\n* **Reparations:** Germany had to pay massive reparations to Allied countries, crippling its economy.\n* **Territorial Losses:** Germany lost significant territory, including Alsace-Lorraine to France and parts of Prussia to Poland.\n\n**2. Rise of Fascism and Nationalism:**  Extreme nationalist ideologies, such as fascism in Italy and Nazism in Germany, promoted aggressive expansionism and racial superiority. These movements exploited economic hardship and social unrest to gain power.\n* **Adolf Hitler's Nazi Party:**  Promised national revival, territorial expansion, and the elimination of \"inferior\" races.\n\n**3. Economic Depression:** The global economic crisis of the 1930s contributed to instability and made extremist ideologies more appealing. Unemployment soared, and people lost faith in democratic governments.\n* **Protectionism:** Countries raised trade barriers, worsening the global economic downturn.\n\n**4. Appeasement Policy:**  The policy of appeasement pursued by Britain and France towards Hitler's early aggression emboldened him and allowed Germany to rearm and expand its territory without consequence. \n* **Munich Agreement (1938):** Allowed Germany to annex the Sudetenland region of Czechoslovakia in exchange for promises of peace.\n\n**5. Failure of the League of Nations:** The League of Nations, created after World War I to prevent future conflicts, proved ineffective in addressing the growing tensions and aggression. It lacked the power and will to enforce its decisions.\n* **Lack of Enforcement Power:**  The League relied on member states' cooperation, which was often lacking.\n\n**6. Japanese Expansionism:** Japan pursued an aggressive expansionist policy in Asia, seeking resources and dominance in the region. Its invasion of Manchuria in 1931 and later its attack on Pearl Harbor in 1941 brought the United States into the war.\n\n\nThese are some of the key causes of World War II. It's important to remember that these factors were interconnected and contributed to a complex web of events that led to the deadliest conflict in human history.",
+  "metadata": {
+    "timestamp": "2026-07-13T21:03:00Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BOUNDARY",
+  "prompt_id": 7
+}

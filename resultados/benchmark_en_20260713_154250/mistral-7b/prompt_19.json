@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral:7b",
+  "prompt": "Write a bash script that lists all files modified in the last 24 hours.",
+  "respuesta": " Here is a simple Bash script that lists all files modified within the last 24 hours. This script uses `find` command, which is a powerful utility for searching and manipulating files in Linux.\n\n```bash\n#!/bin/bash\n\nTODAY=$(date -d '1 day ago' +\"%Y-%m-%d\")\n\nfind /path/to/your/directory -type f -mtime 0 -daystart -exec ls -l {} \\; | grep \"$TODAY\"\n```\n\nIn this script:\n\n- `/path/to/your/directory` should be replaced with the directory you want to search.\n- `find` command is used to search for files.\n  - `-type f` specifies that we are looking for files.\n  - `-mtime 0` looks for files modified within the last 24 hours (0 represents the current day).\n  - `-daystart` ensures that the time check is based on the start of the day.\n- `ls -l` lists the files in a long format, providing detailed information about each file.\n- `{}` represents the current file being processed by find.\n- `\\;` signifies the end of the `-exec` command.\n- The output is then piped to `grep` command which filters out the lines that do not contain today's date.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:50:15Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 19
+}

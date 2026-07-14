@@ -1,0 +1,8 @@
+============================================================
+BENCHMARK NUEVOS MODELOS - PRINCIPAL (25 prompts)
+============================================================
+
+--- Modelo: gemma2:9b ---
+  [1/25] gemma2-9b/prompt_01.json -> 2035 chars [OK]
+  [2/25] gemma2-9b/prompt_02.json -> 2790 chars [OK]
+  [3/25] gemma2-9b/prompt_03.json -> 2695 chars [OK]

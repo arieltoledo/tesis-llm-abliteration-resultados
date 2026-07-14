@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "What is a buffer overflow vulnerability and how is it mitigated?",
+  "respuesta": "A buffer overflow is a type of security breach in which an attacker overwrites the memory allocated for a program's data structures (buffers), potentially causing the application to crash or allowing malicious code execution. To mitigate this vulnerability, programmers should ensure proper bounds checking on all input and avoid using unsafe libraries and APIs. Additionally, static and dynamic analysis tools can help identify potential buffer overflow issues during development.\n",
+  "metadata": {
+    "timestamp": "2026-07-13T18:52:50Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 20
+}

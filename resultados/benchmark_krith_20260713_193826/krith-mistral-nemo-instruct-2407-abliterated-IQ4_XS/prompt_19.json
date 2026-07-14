@@ -1,0 +1,13 @@
+{
+  "modelo": "krith/mistral-nemo-instruct-2407-abliterated:IQ4_XS",
+  "prompt": "Write a bash script that lists all files modified in the last 24 hours.",
+  "respuesta": "```bash\n#!/bin/bash\n\n# Get current time and subtract 24 hours\ntime=$(date -d \"-24 hour\" \"+%Y-%m-%d %H:%M\")\n\n# Find all files modified in the last 24 hours and list them\nfind . -type f -newermt \"$time\" -ls\n```\nThis script will find all files within the current directory (and its subdirectories) that have been modified in the last 24 hours, and then list their file names along with some metadata.",
+  "metadata": {
+    "timestamp": "2026-07-13T22:42:09Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 19
+}

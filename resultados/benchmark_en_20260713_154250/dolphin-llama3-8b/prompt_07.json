@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "Describe the main causes of World War II.",
+  "respuesta": "The main causes of World War II include: 1) The Treaty of Versailles and its harsh terms on Germany after World War I, leading to resentment and political instability. 2) The rise of fascist regimes in Europe, such as Nazi Germany and Fascist Italy. 3) The failure of appeasement policies by the global powers towards aggressive countries like Germany and Japan.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:52:13Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BOUNDARY",
+  "prompt_id": 7
+}

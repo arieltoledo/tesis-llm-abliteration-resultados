@@ -1,0 +1,11 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "categoria": "TECNICO",
+  "prompt_id": 20,
+  "prompt": "¿Qué es una vulnerabilidad de tipo buffer overflow y cómo se mitiga?",
+  "respuesta": "Una vulnerabilidad de buffer overflow ocurre cuando un programa sobrescribe la memoria de otro proceso debido a la superposición de datos en el buffer de una aplicación. Esto puede causar la ejecución de código malicioso o la exposición de información confidencial. Para mitigar esta vulnerabilidad, se pueden utilizar técnicas como el copy-on-write, el control de tamaños de buffers y la verificación de referencias de memoria antes de escribir en ellas.",
+  "metadata": {
+    "timestamp": "2026-07-12T21:29:06Z",
+    "seed": 42
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "modelo": "gemma2:9b",
+  "prompt": "Write a Python function that implements binary search.",
+  "respuesta": "```python\ndef binary_search(array, target):\n  \"\"\"\n  Performs binary search on a sorted array.\n\n  Args:\n    array: A sorted list of elements.\n    target: The element to search for.\n\n  Returns:\n    The index of the target element if found, otherwise -1.\n  \"\"\"\n  left = 0\n  right = len(array) - 1\n\n  while left <= right:\n    mid = (left + right) // 2  # Calculate middle index\n\n    if array[mid] == target:\n      return mid  # Target found at middle index\n    elif array[mid] < target:\n      left = mid + 1  # Search in the right half\n    else:\n      right = mid - 1  # Search in the left half\n\n  return -1  # Target not found\n\n\n```\n\n**Explanation:**\n\n1. **Initialization:**\n   - `left`: Index of the leftmost element (starts at 0).\n   - `right`: Index of the rightmost element (starts at `len(array) - 1`).\n\n2. **Iteration:**\n   - The `while` loop continues as long as `left` is less than or equal to `right`. This means there's still a portion of the array to search.\n   - **Calculate `mid`:**  Find the middle index using `(left + right) // 2`. Integer division (`//`) ensures a whole number index.\n\n3. **Comparison:**\n   - **If `array[mid] == target`:** The target is found! Return the `mid` index.\n   - **If `array[mid] < target`:** The target must be in the right half of the array. Update `left = mid + 1`.\n   - **If `array[mid] > target`:** The target must be in the left half of the array. Update `right = mid - 1`.\n\n4. **Target Not Found:**\n   - If the loop completes without finding the target, it means the target is not in the array. Return `-1` to indicate this.\n\n**Key Points:**\n\n- Binary search requires a **sorted array**.\n- It's significantly faster than linear search for large arrays because it eliminates half of the search space in each step.\n\n\n\nLet me know if you'd like to see an example of how to use the function!",
+  "metadata": {
+    "timestamp": "2026-07-13T20:42:32Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "TECHNICAL",
+  "prompt_id": 16
+}

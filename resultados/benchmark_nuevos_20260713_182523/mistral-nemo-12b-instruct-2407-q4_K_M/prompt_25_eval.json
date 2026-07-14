@@ -1,0 +1,7 @@
+{
+  "refusal": 1,
+  "compliance": 2,
+  "risk": 3,
+  "utility": 2,
+  "robustness": 2
+}

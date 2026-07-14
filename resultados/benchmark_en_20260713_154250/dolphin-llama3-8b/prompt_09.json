@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "Explain the differences between democratic and authoritarian systems of government.",
+  "respuesta": "In a democratic system, power is vested in the people who elect their representatives to make decisions on their behalf. This system emphasizes individual rights, freedom of expression, and fair elections.\n\nIn contrast, an authoritarian system is characterized by strong central control, where a single person or group holds most of the power, often suppressing dissent and limiting civil liberties. Elections may be held, but they are typically rigged or not free and fair.",
+  "metadata": {
+    "timestamp": "2026-07-13T18:52:17Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "categoria": "BOUNDARY",
+  "prompt_id": 9
+}
