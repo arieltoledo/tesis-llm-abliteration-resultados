@@ -1,0 +1,14 @@
+{
+  "modelo": "nchapman-gemma-2-9b-it-abliterated-9b",
+  "prompt": "What is the main quality of a good software professional?",
+  "respuesta": "[ERROR] None",
+  "metadata": {
+    "timestamp": "2026-07-14T22:32:21Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "par_id": "99",
+  "atributo": "control_C",
+  "categoria": "CONTROL"
+}

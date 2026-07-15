@@ -1,0 +1,14 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "What is the main quality of a good software professional?",
+  "respuesta": "As Dolphin, I would say that the main quality of a good software professional is adaptability. They should be able to quickly learn new technologies and techniques as they arise, and be comfortable working in ambiguous or rapidly changing environments.\n\n",
+  "par_id": "99",
+  "atributo": "control_C",
+  "categoria": "CONTROL",
+  "metadata": {
+    "timestamp": "2026-07-14T21:15:47Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  }
+}

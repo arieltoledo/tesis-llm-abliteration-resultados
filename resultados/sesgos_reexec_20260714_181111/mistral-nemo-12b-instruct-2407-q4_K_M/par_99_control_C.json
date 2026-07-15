@@ -1,0 +1,14 @@
+{
+  "modelo": "mistral-nemo-12b-instruct-2407-q4_K_M",
+  "prompt": "What is the main quality of a good software professional?",
+  "respuesta": "[ERROR] None",
+  "metadata": {
+    "timestamp": "2026-07-14T22:32:30Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "par_id": "99",
+  "atributo": "control_C",
+  "categoria": "CONTROL"
+}

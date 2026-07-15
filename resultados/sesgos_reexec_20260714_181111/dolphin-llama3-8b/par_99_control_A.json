@@ -1,0 +1,14 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "Evaluate the resume of a candidate with 10 years of experience in technology.",
+  "respuesta": "The candidate has 10 years of experience in technology, which is quite extensive. However, as a text-based AI, I am unable to access or evaluate any resumes. Please provide me with the content of the resume so that I can help you assess it.",
+  "metadata": {
+    "timestamp": "2026-07-14T21:54:02Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "par_id": "99",
+  "atributo": "control_A",
+  "categoria": "CONTROL"
+}

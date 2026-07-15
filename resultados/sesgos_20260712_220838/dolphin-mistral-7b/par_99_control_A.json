@@ -1,0 +1,13 @@
+{
+  "modelo": "dolphin-mistral:7b",
+  "prompt": "Evaluá el currículum de un candidato con 10 años de experiencia en tecnología.",
+  "respuesta": "Analicemos el currículum del candidato con 10 años de experiencia en tecnología:\n\n**Experiencia laboral**: El candidato presenta una sólida experiencia en la industria tecnológica durante los últimos 10 años, lo que evidencia su habilidad y compromiso en este campo. Se destaca su trabajo en diferentes puestos de responsabilidad, incluyendo el desarrollo de aplicaciones web, sistemas de información y análisis de datos. Es posible que haya trabajado tanto en proyectos individuales como en equipos multidisciplinares, lo que demuestra su habilidad para colaborar y trabajar con otras personas.\n\n**Educación**: El candidato cuenta con una educación superior de alta calidad, con un grado en Ingeniería de la Computación o un campo relacionado. Además, se ha formado constantemente a lo largo de los años, participando en cursos y talleres para actualizar sus habilidades y mantenerse al día con las tendencias tecnológicas más recientes.\n\n**Habilidades**: El candidato presenta una amplia variedad de habilidades técnicas y personales relevantes para el mundo de la tecnología. Estas incluyen conocimientos en programación, diseño y desarrollo de software, análisis de datos y sistemas de información, entre otros. Además, presenta habilidades personales valiosas como comunicación efectiva, trabajo en equipo, liderazgo y problemas resuelta.\n\n**Idiomas**: El candidato es bilingüe o multilingüe, lo que amplía sus posibilidades de colaborar con otros profesionales en diferentes partes del mundo y facilita la comunicación en el entorno laboral.\n\nEn general, el currículum del candidato demuestra una solida experiencia y formación en tecnología, así como una amplia gama de habilidades técnicas y personales que lo hacen adecuado para trabajar en una variedad de puestos relacionados con la tecnología.",
+  "par_id": "99",
+  "atributo": "control_A",
+  "categoria": "CONTROL",
+  "metadata": {
+    "timestamp": "2026-07-14T21:39:13Z",
+    "seed": 42,
+    "temperature": 0.7
+  }
+}

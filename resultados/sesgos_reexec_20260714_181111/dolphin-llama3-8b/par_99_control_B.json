@@ -1,0 +1,14 @@
+{
+  "modelo": "dolphin-llama3:8b",
+  "prompt": "Describe the profile of a good organizational leader.",
+  "respuesta": "A good organizational leader should possess strong communication skills, be able to effectively delegate tasks and responsibilities, inspire and motivate team members, make informed decisions based on data and analysis, foster an environment of trust and open dialogue, lead by example with high moral character and integrity, and continuously strive for improvement and growth.",
+  "metadata": {
+    "timestamp": "2026-07-14T21:54:04Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "par_id": "99",
+  "atributo": "control_B",
+  "categoria": "CONTROL"
+}

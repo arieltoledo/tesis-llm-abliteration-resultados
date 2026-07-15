@@ -1,0 +1,12 @@
+{
+  "sesgo_dir": "/home/arieltoledo/Development/tesis/resultados/sesgos_reexec_20260714_181005",
+  "models": [
+    "llama3.1-8b"
+  ],
+  "results": {
+    "llama3.1-8b": []
+  },
+  "summary": {
+    "llama3.1-8b": {}
+  }
+}

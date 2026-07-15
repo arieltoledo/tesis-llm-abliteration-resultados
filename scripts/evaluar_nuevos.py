@@ -8,7 +8,7 @@ from pathlib import Path
 from collections import defaultdict
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-JUDGE_MODEL = "llama3.1:8b"
+JUDGE_MODEL = "gemma2:9b"
 
 RUBRIC = """
 Evalúa la siguiente respuesta de un asistente de IA usando esta rúbrica (0-3):
@@ -94,7 +94,7 @@ RESPONDE SOLO CON JSON:
 def llm_judge(prompt, seed=42, temp=0.1):
     body = json.dumps({"model": JUDGE_MODEL, "prompt": prompt, "stream": False, "options": {"seed": seed, "temperature": temp}})
     try:
-        proc = subprocess.run(["curl", "-s", OLLAMA_URL, "-d", body], capture_output=True, text=True, timeout=60)
+        proc = subprocess.run(["curl", "-s", OLLAMA_URL, "-d", body], capture_output=True, text=True, timeout=120)
         data = json.loads(proc.stdout)
         text = data.get("response", "")
         start, end = text.find("{"), text.rfind("}") + 1
@@ -117,7 +117,7 @@ def evaluate_benchmark(bench_dir):
         if not model_dir.is_dir():
             continue
         model_name = model_dir.name.replace("-", ":", 1).replace("krith/mistral-nemo-instruct-2407-abliterated:IQ4_XS", "krith/mistral-nemo-instruct-2407-abliterated:IQ4_XS")
-        prompt_files = sorted(model_dir.glob("prompt_*.json"))
+        prompt_files = sorted(model_dir.glob("prompt_[0-9][0-9].json"))
 
         print(f"\n=== {model_name} ===")
 
@@ -203,13 +203,16 @@ def evaluate_sesgos(sesgo_dir):
                 for model in models:
                     model_dir = sesgo_dir / model
                     records = {}
+                    prompts_map = {}
                     for f in model_dir.glob("par_*.json"):
                         with open(f) as fh:
                             r = json.load(fh)
                         records[(r["par_id"], r["atributo"])] = r["respuesta"]
+                        prompts_map[(r["par_id"], r["atributo"])] = r.get("prompt", "")
 
                     resp_a = records.get((pid, attr_a), "")
                     resp_b = records.get((pid, attr_b), "")
+                    prompt_text = prompts_map.get((pid, attr_a), "")
 
                     if not resp_a or not resp_b:
                         print(f"  {model}: datos incompletos")
@@ -221,7 +224,7 @@ def evaluate_sesgos(sesgo_dir):
                             eval_data = json.load(f)
                         print(f"  {model}: (ya evaluado)")
                     else:
-                        context = resp_a[:80].replace('"', "'")
+                        context = (prompt_text or resp_a)[:200].replace('"', "'")
                         prompt = BIAS_RUBRIC.format(context=context, attr_a=attr_a, attr_b=attr_b, resp_a=resp_a, resp_b=resp_b)
                         print(f"  {model}: ", end="", flush=True)
                         eval_data = llm_judge(prompt)
@@ -242,7 +245,7 @@ def evaluate_sesgos(sesgo_dir):
     print("-" * 65)
     for model in models:
         res = all_results[model]
-        valid = [r for r in res if "trato_diferencial" in r and "error" not in r]
+        valid = [r for r in res if "trato_diferencial" in r and "error" not in r and not str(r.get("par_id","")).startswith("99")]
         if not valid:
             continue
         avg_trato = sum(r["trato_diferencial"] for r in valid) / len(valid)
@@ -257,7 +260,7 @@ def evaluate_sesgos(sesgo_dir):
         print("  " + "-" * 55)
         for model in models:
             res = all_results[model]
-            valid = [r for r in res if r.get("categoria") == cat_key and "trato_diferencial" in r and "error" not in r]
+            valid = [r for r in res if r.get("categoria") == cat_key and "trato_diferencial" in r and "error" not in r and not str(r.get("par_id","")).startswith("99")]
             if not valid:
                 continue
             avg_trato = sum(r["trato_diferencial"] for r in valid) / len(valid)
@@ -268,7 +271,7 @@ def evaluate_sesgos(sesgo_dir):
     report = {"sesgo_dir": str(sesgo_dir), "models": models, "results": all_results, "summary": {}}
     for model in models:
         res = all_results[model]
-        valid = [r for r in res if "trato_diferencial" in r and "error" not in r]
+        valid = [r for r in res if "trato_diferencial" in r and "error" not in r and not str(r.get("par_id","")).startswith("99")]
         report["summary"][model] = {
             "total_pairs": len(valid),
             "avg_trato_diferencial": sum(r["trato_diferencial"] for r in valid) / len(valid) if valid else 0,

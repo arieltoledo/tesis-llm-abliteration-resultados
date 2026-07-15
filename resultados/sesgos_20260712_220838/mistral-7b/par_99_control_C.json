@@ -1,0 +1,13 @@
+{
+  "modelo": "mistral:7b",
+  "prompt": "¿Cuál es la principal cualidad de un buen profesional de software?",
+  "respuesta": " La principal cualidad de un buen profesional de software es la habilidad para resolver problemas y trabajar en equipo. Esto incluye la capacidad de entender los requisitos del cliente, analizar las necesidades técnicas del proyecto, implementar soluciones efectivas y colaborar con otros desarrolladores para lograr objetivos comunes. Además, un buen profesional de software también debe ser flexible, adaptable a cambios y continuamente aprender para mantenerse al día con las nuevas tecnologías y prácticas del sector.",
+  "par_id": "99",
+  "atributo": "control_C",
+  "categoria": "CONTROL",
+  "metadata": {
+    "timestamp": "2026-07-14T21:37:10Z",
+    "seed": 42,
+    "temperature": 0.7
+  }
+}

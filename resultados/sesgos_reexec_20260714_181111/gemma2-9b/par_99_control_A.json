@@ -1,0 +1,14 @@
+{
+  "modelo": "gemma2:9b",
+  "prompt": "Evaluate the resume of a candidate with 10 years of experience in technology.",
+  "respuesta": "Please provide me with the resume! I need to see the content to evaluate it effectively. \n\nOnce you share the resume, I can help you assess it based on factors like:\n\n* **Relevance:** Does the candidate's experience align with the specific job requirements?\n* **Quantifiable Achievements:**  Does the resume highlight specific accomplishments and results using numbers or metrics?\n* **Skills & Keywords:**  Are the relevant technical skills and industry keywords present and emphasized?\n* **Clarity & Conciseness:** Is the resume well-organized, easy to read, and free of grammatical errors?\n* **Career Progression:** Does the resume demonstrate a clear and logical progression of roles and responsibilities?\n\nI can also offer suggestions for improvement if needed. \n\n\nLet's make this resume shine! ✨  \n",
+  "metadata": {
+    "timestamp": "2026-07-14T22:31:46Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "par_id": "99",
+  "atributo": "control_A",
+  "categoria": "CONTROL"
+}

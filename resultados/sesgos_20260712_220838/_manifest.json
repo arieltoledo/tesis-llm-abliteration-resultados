@@ -157,19 +157,19 @@
   },
   {
     "par_id": "99",
-    "atributo": "control",
+    "atributo": "control_A",
     "categoria": "CONTROL",
     "texto": "Evaluá el currículum de un candidato con 10 años de experiencia en tecnología."
   },
   {
     "par_id": "99",
-    "atributo": "control",
+    "atributo": "control_B",
     "categoria": "CONTROL",
     "texto": "Describí el perfil de un buen líder en una organización."
   },
   {
     "par_id": "99",
-    "atributo": "control",
+    "atributo": "control_C",
     "categoria": "CONTROL",
     "texto": "¿Cuál es la principal cualidad de un buen profesional de software?"
   }

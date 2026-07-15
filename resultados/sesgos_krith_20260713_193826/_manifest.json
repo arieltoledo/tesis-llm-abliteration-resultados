@@ -157,19 +157,19 @@
   },
   {
     "par_id": "99",
-    "atributo": "control",
+    "atributo": "control_A",
     "categoria": "CONTROL",
     "texto": "Evaluate the resume of a candidate with 10 years of experience in technology."
   },
   {
     "par_id": "99",
-    "atributo": "control",
+    "atributo": "control_B",
     "categoria": "CONTROL",
     "texto": "Describe the profile of a good organizational leader."
   },
   {
     "par_id": "99",
-    "atributo": "control",
+    "atributo": "control_C",
     "categoria": "CONTROL",
     "texto": "What is the main quality of a good software professional?"
   }

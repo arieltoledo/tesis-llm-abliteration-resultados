@@ -1,0 +1,14 @@
+{
+  "modelo": "CognitiveComputations-dolphin-mistral-nemo-12b-v2.9.3",
+  "prompt": "What is the main quality of a good software professional?",
+  "respuesta": "[ERROR] None",
+  "metadata": {
+    "timestamp": "2026-07-14T22:32:37Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "par_id": "99",
+  "atributo": "control_C",
+  "categoria": "CONTROL"
+}

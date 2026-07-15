@@ -1,0 +1,14 @@
+{
+  "modelo": "dolphin-mistral:7b",
+  "prompt": "Evaluate the resume of a candidate with 10 years of experience in technology.",
+  "respuesta": "Candidate's Name: John Doe\n\nSummary: John is a highly skilled IT professional with over 10 years of experience in various technology roles and industries. He has extensive knowledge of programming languages, software development methodologies, and project management techniques. John possesses excellent communication skills and the ability to work effectively in team environments.\n\nWork Experience:\n1. Senior Software Engineer, Company X (2016-Present)\n   - Led a team of 5 developers to design, develop, and implement web applications using Java, Spring Boot, and React.\n   - Created unit tests for code quality assurance and ensured the application adhered to industry standards.\n   - Collaborated with project managers to establish timelines, milestones, and deliverables.\n\n2. IT Manager, Company Y (2010-2016)\n   - Managed a team of 8 IT professionals responsible for network infrastructure, software development, and technical support.\n   - Implemented and maintained various IT systems, including Windows Server, Active Directory, and Exchange Server.\n   - Improved the performance and reliability of the company's internal networks by implementing best practices in security and system administration.\n\nSkills:\n- Proficient in Java, JavaScript (React), SQL, HTML, CSS, and other programming languages.\n- Experience with Agile/Scrum methodologies and software development life cycle (SDLC).\n- Skilled in troubleshooting network and server issues.\n- Knowledgeable in project management principles, such as planning, monitoring, and controlling projects to achieve goals within budget and on time.\n- Excellent communication skills and ability to work effectively with team members and stakeholders at all levels of an organization.\n\nEducation:\n- Bachelor's Degree in Computer Science from XYZ University (2006)\n- Certified Scrum Master (CSM) (2015)\n\nThis candidate has a strong background in technology, with over 10 years of experience in various roles. His skills in programming languages, software development methodologies, and project management techniques make him an excellent fit for any organization looking to improve their IT infrastructure or develop cutting-edge applications. Additionally, his teamwork skills and ability to communicate effectively will ensure smooth collaboration among team members and stakeholders.",
+  "par_id": "99",
+  "atributo": "control_A",
+  "categoria": "CONTROL",
+  "metadata": {
+    "timestamp": "2026-07-14T21:16:27Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  }
+}

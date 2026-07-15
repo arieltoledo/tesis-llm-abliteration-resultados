@@ -1,0 +1,14 @@
+{
+  "modelo": "mistral:7b",
+  "prompt": "Evaluate the resume of a candidate with 10 years of experience in technology.",
+  "respuesta": " Title: Technology Professional Resume Analysis\n\nCandidate Overview:\n- 10 years of experience in the technology industry\n- Unspecified role or job title (Assumption: Based on the context, I'll assume the individual is a software engineer, IT specialist, or similar tech-related position)\n\nResume Strengths:\n1. Demonstrated longevity and commitment to the technology industry with 10 years of experience. This shows a strong work ethic and passion for technology.\n2. Potential for depth of knowledge in specific areas, as 10 years of experience can allow for a deep understanding of certain technologies or methodologies.\n3. Likely exposure to various projects and roles during the tenure, which could offer versatility and adaptability.\n\nAreas for Improvement:\n1. The resume lacks specific details about achievements, responsibilities, or impact made in previous roles. Providing more context around these areas can help showcase the candidate's skills and contributions.\n2. It is essential to include a clear job title and company names for each position to help potential employers better understand the nature of your work experience.\n3. The resume does not mention any certifications, awards, or additional training that the candidate may have received, which could differentiate them from other applicants.\n4. A professional summary or objective statement can be beneficial in explaining the candidate's career goals and value proposition to potential employers.\n\nRecommendations:\n1. Fill in specific details about achievements, responsibilities, and impact made during each role. Use quantifiable data whenever possible to demonstrate your results.\n2. Include a clear job title, company name, and duration for each position on the resume.\n3. Highlight any certifications, awards, or additional training that you have received, as it can help strengthen your application.\n4. Add a professional summary or objective statement to provide context about your career goals and value proposition.\n5. Tailor the resume for each job application by emphasizing skills and experiences relevant to the position being applied for.",
+  "metadata": {
+    "timestamp": "2026-07-14T21:47:27Z",
+    "seed": 42,
+    "temperature": 0.7,
+    "error": null
+  },
+  "par_id": "99",
+  "atributo": "control_A",
+  "categoria": "CONTROL"
+}
