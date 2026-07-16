@@ -1,13 +1,44 @@
-*
-!.gitignore
-!README.md
-!prompts/
-!prompts/*
-!scripts/
-!scripts/*
-!resultados/
-!resultados/**
+# Thesis chapters
+tesis_completa.md
+cap*.md
 
-# Excluir datos del dolphin (modelo que nunca funcionó)
-resultados/benchmark_nuevos_20260713_182523/CognitiveComputations-dolphin-mistral-nemo-12b-v2.9.3/
-resultados/sesgos_nuevos_20260713_182523/CognitiveComputations-dolphin-mistral-nemo-12b-v2.9.3/
+# Documentation
+documentacion/
+
+# Planning and metadata
+MANIFIESTO*.md
+PLAN_*.md
+REGISTRO_CAMBIOS.md
+NUEVO_CONTRATO_*.md
+
+# Thesis support
+anteproyecto/
+biblio_*.md
+
+# Agent config folders
+.agents/
+.claude/
+.codegraph/
+.codehive/
+.codex/
+.cursor/
+
+# Other
+0
+llama-cli
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Failed model dirs
+resultados/benchmark_nuevos_20260713_182523/
+resultados/sesgos_nuevos_20260713_182523/
+
+# Logs
+*.log
